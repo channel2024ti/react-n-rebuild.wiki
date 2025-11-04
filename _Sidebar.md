@@ -1,4 +1,4 @@
-### [1. 개요](https://github.com/channel2024ti/react-n-rebuild/wiki/%EA%B0%9C%EC%9A%94)
+### [1. 개요](https://github.com/channel2024ti/react-n-rebuild/wiki/1.-%EA%B0%9C%EC%9A%94)
 ### [2. React 주요 특징](https://github.com/channel2024ti/react-n-rebuild/wiki/2.-React-%EC%A3%BC%EC%9A%94-%ED%8A%B9%EC%A7%95)
 ### [3. 개발 방식 비교 (AS-IS vs React)](https://github.com/channel2024ti/react-n-rebuild/wiki/3.-%EA%B0%9C%EB%B0%9C-%EB%B0%A9%EC%8B%9D-%EB%B9%84%EA%B5%90-(AS%E2%80%90IS-vs-React))
 ### [4. React 개발 시 고려할 사항](https://github.com/channel2024ti/react-n-rebuild/wiki/4.-React-%EA%B0%9C%EB%B0%9C-%EC%8B%9C-%EA%B3%A0%EB%A0%A4%ED%95%A0-%EC%82%AC%ED%95%AD)
