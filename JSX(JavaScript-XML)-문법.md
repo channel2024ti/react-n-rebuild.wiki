@@ -1,3 +1,4 @@
+## JSX(JavaScript XML) 문법
 - JSX는 자바스크립트 확장 문법이다.
 - [Babel](https://babeljs.io/)을 통해 자바스크립트로 변환된다.
 - 리액트의 UI 코드 모습을 HTML 처럼 표현하여 UI 코드의 가독성을 높인다.
